@@ -1,0 +1,27 @@
+{
+  "name": "ウラオモテ｜答えを順に見せる",
+  "short_name": "ウラオモテ",
+  "description": "問題と解き方を映して、答えや途中式をタップで1行ずつ・1か所ずつ見せていきます。［ ］でかこんだ言葉は穴あきになり、押した所だけ開きます。図や教科書の写真も貼れて、問題はセットで保存。授業の答え合わせ・用語の確認に。",
+  "id": "/ura-omote/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#4f46e5",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
